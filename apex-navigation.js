@@ -11,7 +11,7 @@
     ["Quotations","quotations.html","▧"],
     ["Referrals & Relationships","referrals-relationships.html","♧"],
     ["Automation & Workflows","automation-workflows.html","⌘"],
-    ["Tasks & Follow-ups","automation-workflows.html#tasks","☷"],
+    ["Tasks & Follow-ups","tasks-followups.html","☷"],
     ["Analytics & Revenue","analytics-revenue.html","▥"],
     ["Clients & Expansion","clients-expansion.html","♧"],
     ["Data & Imports","data-imports.html","⇧"],
@@ -39,12 +39,12 @@
     ".insight-sidebar .insight-ico{width:19px;text-align:center;font-size:16px;flex:0 0 19px}",
     ".insight-sidebar-foot{margin-top:auto;border-top:1px solid #edf1f7;padding:12px 9px 3px;color:#718096;font-size:10px;line-height:1.5}",
     ".insight-mobile-toggle{display:none!important}",
-    "body>header,body>.top{left:0;width:100%;max-width:100%}",
+    "body>header,body>.top{left:232px;width:calc(100vw - 232px);max-width:none}",
     ".layout{display:block!important;min-height:calc(100vh - 60px)}",
     "body>main,body>.main,body .layout>.main,body .layout>main{width:100%;max-width:none!important}",
     "body .layout>aside:not(.insight-sidebar){display:none!important}",
     ".mobileNav{display:none!important}",
-    "@media(max-width:760px){body{padding-left:0!important}body>header,body>.top{left:0;width:100%;max-width:100%;padding-left:52px!important}.insight-mobile-toggle{display:grid!important;position:fixed;top:9px;left:9px;z-index:60;width:36px;height:36px;place-items:center;border:1px solid #d9e3f1;border-radius:9px;background:#fff;color:#14264b;font-size:18px;box-shadow:0 2px 8px #1d3c6517}.insight-sidebar{transform:translateX(-105%);transition:transform .2s ease;width:min(280px,85vw);box-shadow:8px 0 28px #12224c26}body.insight-shell-open .insight-sidebar{transform:translateX(0)}.insight-sidebar-backdrop{display:none;position:fixed;inset:0;background:#12224c66;z-index:35}body.insight-shell-open .insight-sidebar-backdrop{display:block}body>main,body>.main,body .layout>.main,body .layout>main{padding:12px!important}}"
+    "@media(max-width:760px){body{padding-left:0!important}body>header,body>.top{left:0;width:100vw;max-width:100vw;padding-left:52px!important}.insight-mobile-toggle{display:grid!important;position:fixed;top:9px;left:9px;z-index:60;width:36px;height:36px;place-items:center;border:1px solid #d9e3f1;border-radius:9px;background:#fff;color:#14264b;font-size:18px;box-shadow:0 2px 8px #1d3c6517}.insight-sidebar{transform:translateX(-105%);transition:transform .2s ease;width:min(280px,85vw);box-shadow:8px 0 28px #12224c26}body.insight-shell-open .insight-sidebar{transform:translateX(0)}.insight-sidebar-backdrop{display:none;position:fixed;inset:0;background:#12224c66;z-index:35}body.insight-shell-open .insight-sidebar-backdrop{display:block}body>main,body>.main,body .layout>.main,body .layout>main{padding:12px!important}}"
   ].join("");
   document.head.appendChild(style);
   const navItem = x => '<a href="' + x[1] + '" class="' + (x[0]===active?"active":"") + '"' + (x[0]===active?' aria-current="page"':'') + '><span class="insight-ico">' + x[2] + '</span><span>' + x[0] + '</span></a>';
