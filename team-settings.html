@@ -24,4 +24,4 @@ function renderLog(){let a=get(L,[]);document.getElementById('logs').innerHTML=a
 function clearLog(){if(!confirm('Clear local activity log?'))return;localStorage.removeItem(L);renderLog()}
 function resetPrefs(){if(!confirm('Reset workspace preferences?'))return;localStorage.removeItem(S);document.querySelectorAll('#workspace input,#workspace textarea,#workspace select,#profile input,#preferences input,#preferences select').forEach(x=>x.value='');log('Settings reset');toast('Settings reset')}
 load();
-</script></body></html>
+</script><script src="apex-navigation.js"></script></body></html>
