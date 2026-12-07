@@ -18,6 +18,6 @@ function removeClient(id){if(!confirm('Delete this client account?'))return;data
 function closeModal(){document.getElementById('bg').style.display='none'}
 function toast(t){let el=document.getElementById('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2200)}
 function reset(){['search','status','type'].forEach(id=>document.getElementById(id).value='');render()}
-function exportCSV(){let keys=['company','contact','email','phone','services','status','health','mrr','renewal','growthType','owner','growthValue','growthNotes','notes'];let csv=[keys,...data.map(x=>keys.map(k=>x[k]??''))].map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='falcon-apex-clients.csv';a.click();toast('Client CSV exported')}
+function exportCSV(){let keys=['company','contact','email','phone','services','status','health','mrr','renewal','growthType','owner','growthValue','growthNotes','notes'];let csv=[keys,...data.map(x=>keys.map(k=>x[k]??''))].map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='f1-insight-clients.csv';a.click();toast('Client CSV exported')}
 document.getElementById('bg').onclick=e=>{if(e.target.id==='bg')closeModal()};render();
 </script><script src="apex-navigation.js"></script></body></html>
