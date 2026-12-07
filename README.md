@@ -1,8 +1,8 @@
-# Falcon One APEX
+# F1 INSIGHT
 
 AI Business Development & Growth Intelligence Platform.
 
-This repository contains the original Falcon One Prospect dashboard prototype with the approved APEX product branding and an added Quotations module. The original dashboard layout and styling are retained.
+This repository contains the F1 INSIGHT business development and growth intelligence platform and an added Quotations module. The original dashboard layout and styling are retained.
 
 ## Run locally
 
