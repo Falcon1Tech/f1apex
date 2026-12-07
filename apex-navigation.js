@@ -34,7 +34,7 @@
     ".apex-sidebar .apex-ico{width:19px;text-align:center;font-size:16px;flex:0 0 19px}",
     ".apex-sidebar-foot{margin-top:auto;border-top:1px solid #edf1f7;padding:12px 9px 3px;color:#718096;font-size:10px;line-height:1.5}",
     ".apex-mobile-toggle{display:none!important}",
-    "body>header,body>.top{left:232px;max-width:calc(100% - 232px);width:calc(100% - 232px)}",
+    "body>header,body>.top{left:0;width:100%;max-width:100%}",
     ".layout{display:block!important;min-height:calc(100vh - 60px)}",
     "body>main,body>.main,body .layout>.main,body .layout>main{width:100%;max-width:none!important}",
     "body .layout>aside:not(.apex-sidebar){display:none!important}",
