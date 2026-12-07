@@ -32,4 +32,4 @@ function generateReport(){let x=db[selected];reportText='FALCON ONE APEX — PRE
 function copyReport(){let t=document.getElementById('report').textContent;navigator.clipboard?.writeText(t).then(()=>alert('Report copied')).catch(()=>alert('Copy unavailable; select the report text manually.'))}
 function downloadReport(){let t=document.getElementById('report').textContent;let b=new Blob([t],{type:'text/plain'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='company-intelligence-report.txt';a.click();URL.revokeObjectURL(a.href)}
 render();selectCompany(0);
-</script></body></html>
+</script><script src="apex-navigation.js"></script></body></html>
