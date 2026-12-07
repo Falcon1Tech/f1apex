@@ -1,4 +1,4 @@
-name: Deploy Falcon One APEX to GitHub Pages
+name: Deploy Falcon One Insight to GitHub Pages
 
 on:
   push:
