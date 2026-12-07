@@ -1,3 +1,4 @@
+// Shared persistent navigation for every APEX module page.
 (() => {
   const links = [
     ["Command Centre","index.html","⌂"],
