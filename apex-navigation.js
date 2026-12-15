@@ -17,28 +17,36 @@
     (groups.flatMap(g => g[1]).find(x => x[1] === path)?.[0] || "Command Centre");
   const style = document.createElement("style");
   style.textContent = `
-    :root{--f1-red:#e52537;--f1-blue:#1768e8;--f1-navy:#12224c;--f1-bg:#f3f6fb;--f1-line:#dce4ef;--f1-muted:#64748b;--f1-sidebar:252px}
+    :root{--f1-red:#e52537;--f1-blue:#1768e8;--f1-navy:#12224c;--f1-bg:#f3f6fb;--f1-line:#dce4ef;--f1-muted:#64748b;--f1-sidebar:238px}
     body{padding-left:var(--f1-sidebar)!important;background:var(--f1-bg)!important;min-width:320px}
-    .insight-sidebar{position:fixed;inset:0 auto 0 0;width:var(--f1-sidebar);background:#fff;border-right:1px solid var(--f1-line);z-index:40;display:flex;flex-direction:column;padding:16px 12px 12px;overflow-y:auto;box-shadow:2px 0 14px #1d3c6508}
-    .insight-sidebar-brand{padding:4px 9px 15px;border-bottom:1px solid #edf1f7;margin-bottom:9px}
-    .insight-sidebar-brand-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
-    .insight-sidebar-brand-row strong{font-size:20px;font-weight:950;letter-spacing:.1px;color:var(--f1-blue);white-space:nowrap}
-    .insight-sidebar-brand-row strong span{color:var(--f1-red)}
-    .insight-sidebar-emblem{width:55px;height:55px;object-fit:contain;flex:0 0 55px}
-    .insight-sidebar-label{font-size:10px;text-transform:uppercase;letter-spacing:1.25px;color:#8492a8;font-weight:850;padding:13px 10px 5px}
-    .insight-sidebar a{display:flex;align-items:center;gap:11px;padding:10px 12px;min-height:40px;border-radius:9px;text-decoration:none;color:#263957;font-size:13px;font-weight:620;white-space:nowrap;margin:1px 0;transition:background .15s,color .15s}
-    .insight-sidebar a:hover{background:#edf4ff;color:var(--f1-blue)}
-    .insight-sidebar a.active{background:linear-gradient(100deg,#f32339,#bd1027);color:#fff;box-shadow:0 3px 10px #e5253730}
+    .insight-sidebar{position:fixed;inset:0 auto 0 0;width:var(--f1-sidebar);background:linear-gradient(180deg,#071735 0%,#0b1d42 62%,#102b5d 100%);border-right:1px solid #1d3d70;z-index:40;display:flex;flex-direction:column;padding:18px 10px 12px;overflow-y:auto;box-shadow:5px 0 24px #06142d30;color:#fff}
+    .insight-sidebar-brand{padding:2px 8px 18px;border-bottom:1px solid #ffffff20;margin-bottom:8px}
+    .insight-sidebar-brand-row{display:flex;flex-direction:column-reverse;align-items:center;justify-content:center;gap:9px;text-align:center}
+    .insight-sidebar-brand-row strong{font-size:22px;font-weight:950;letter-spacing:.1px;color:#fff;white-space:nowrap;line-height:1.05}
+    .insight-sidebar-brand-row strong span{color:#f04455}
+    .insight-sidebar-emblem{width:112px;height:112px;object-fit:contain;flex:0 0 112px;filter:drop-shadow(0 5px 12px #0008)}
+    .insight-sidebar-label{font-size:10px;text-transform:uppercase;letter-spacing:1.4px;color:#8fa7cc;font-weight:850;padding:13px 10px 5px}
+    .insight-sidebar a{display:flex;align-items:center;gap:11px;padding:10px 12px;min-height:42px;border-radius:9px;text-decoration:none;color:#edf4ff;font-size:13px;font-weight:620;white-space:nowrap;margin:1px 0;transition:background .15s,color .15s}
+    .insight-sidebar a:hover{background:#ffffff16;color:#fff}
+    .insight-sidebar a.active{background:linear-gradient(100deg,#e52537,#bd1027);color:#fff;box-shadow:0 4px 14px #e5253755}
     .insight-sidebar .insight-ico{width:20px;text-align:center;font-size:17px;flex:0 0 20px}
-    .insight-sidebar-foot{margin-top:auto;border-top:1px solid #edf1f7;padding:12px 9px 3px;color:#718096;font-size:10px;line-height:1.55}
-    .insight-sidebar-foot a{display:inline;padding:0;min-height:0;color:var(--f1-blue);font-size:11px}
+    .insight-sidebar-foot{margin-top:auto;border-top:1px solid #ffffff20;padding:12px 9px 3px;color:#b6c6df;font-size:10px;line-height:1.55}
+    .insight-sidebar-foot a{display:inline;padding:0;min-height:0;color:#8db8ff;font-size:11px}
     .insight-mobile-toggle{display:none!important}
     body>header,body>.top{left:var(--f1-sidebar);width:calc(100vw - var(--f1-sidebar));max-width:none}
     .layout{display:block!important;min-height:calc(100vh - 60px)}
     body>main,body>.main,body .layout>.main,body .layout>main{width:100%;max-width:none!important;min-width:0}
     body .layout>aside:not(.insight-sidebar){display:none!important}
     .mobileNav,.mobile,.mobileMenu{display:none!important}
-    body>header,body>.top{box-shadow:0 2px 12px #1d3c650b}
+    body>header,body>.top{box-shadow:0 2px 12px #1d3c650b;background:#fff;border-bottom:1px solid var(--f1-line);min-height:58px}
+    body>header .brand,body>.top .brand{display:none!important}
+    body>header .subbrand,body>.top .sub,body>.top b,body>header small{border:0!important;padding-left:0!important;font-weight:800;color:var(--f1-navy)}
+    body>header .right,body>.top .right{margin-left:auto}
+    body>main,body>.main,body .layout>.main,body .layout>main{padding:22px 24px!important}
+    body h1{letter-spacing:-.35px}
+    body button,body input,body select,body textarea{font-size:14px}
+    body :focus-visible{outline:3px solid #8db8ff;outline-offset:2px}
+    @media(max-width:760px){body>main,body>.main,body .layout>.main,body .layout>main{padding:14px!important}.insight-sidebar-brand-row strong{font-size:20px}.insight-sidebar-emblem{width:94px;height:94px;flex-basis:94px}}
     @media(max-width:900px){:root{--f1-sidebar:224px}.insight-sidebar{padding-left:9px;padding-right:9px}}
     @media(max-width:760px){
       body{padding-left:0!important}
