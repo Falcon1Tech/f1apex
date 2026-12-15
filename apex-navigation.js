@@ -15,7 +15,8 @@
     ["Analytics & Revenue","analytics-revenue.html","▥"],
     ["Clients & Expansion","clients-expansion.html","♧"],
     ["Data & Imports","data-imports.html","⇧"],
-    ["Team & Settings","team-settings.html","⚙"]
+    ["Team & Settings","team-settings.html","⚙"],
+    ["Prospecting Standard","prospecting-intelligence-standard.md","◎"]
   ];
   const path = location.pathname.split("/").pop() || "index.html";
   const active = path === "automation-workflows.html" && location.hash === "#tasks" ? "Tasks & Follow-ups" :
